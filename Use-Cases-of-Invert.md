@@ -1,4 +1,3 @@
-# Use Cases for Invert
 NOTE: These are not all planned features, but ideas on how Invert could be used, and the with these, the general vision.
 
 Flow Diagram
